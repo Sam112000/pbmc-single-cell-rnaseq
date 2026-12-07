@@ -1,0 +1,7 @@
+scanpy
+python-igraph
+leidenalg
+scikit-learn
+pandas
+numpy
+matplotlib
