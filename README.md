@@ -2,7 +2,7 @@
 
 A short, end-to-end single-cell analysis in Python (Scanpy): quality control, dimensionality reduction, clustering, marker-based cell-type annotation, and a cross-validated classifier that tests whether the annotated cell types are supported by gene expression.
 
-![Summary figure](figures/00_summary.png)
+![Summary figure](00_summary.png)
 
 ## Summary
 
